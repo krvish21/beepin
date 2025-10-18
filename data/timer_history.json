@@ -1,0 +1,72 @@
+[
+  {
+    "id": "1760718086257",
+    "name": "break",
+    "duration": 5000,
+    "actualDuration": 5011,
+    "completed": true,
+    "startTime": 1760718081246,
+    "endTime": 1760718086257,
+    "category": "break",
+    "message": null,
+    "mode": "parallel",
+    "date": "2025-10-17",
+    "timestamp": "2025-10-17T16:21:26.257Z"
+  },
+  {
+    "id": "1760719379518",
+    "name": "something",
+    "duration": 6000,
+    "actualDuration": 6013,
+    "completed": true,
+    "startTime": 1760719373505,
+    "endTime": 1760719379518,
+    "category": "other",
+    "message": null,
+    "mode": "sequential",
+    "date": "2025-10-17",
+    "timestamp": "2025-10-17T16:42:59.519Z"
+  },
+  {
+    "id": "1760719938816",
+    "name": "test",
+    "duration": 10000,
+    "actualDuration": 10001,
+    "completed": true,
+    "startTime": 1760719928815,
+    "endTime": 1760719938816,
+    "category": "other",
+    "message": null,
+    "mode": "single",
+    "date": "2025-10-17",
+    "timestamp": "2025-10-17T16:52:18.817Z"
+  },
+  {
+    "id": "1760760164241",
+    "name": "logout",
+    "duration": 5000,
+    "actualDuration": 5011,
+    "completed": true,
+    "startTime": 1760760159229,
+    "endTime": 1760760164241,
+    "category": "other",
+    "message": null,
+    "mode": "sequential",
+    "date": "2025-10-18",
+    "timestamp": "2025-10-18T04:02:44.241Z"
+  },
+  {
+    "id": "1760764470586",
+    "name": "test",
+    "duration": 30000,
+    "actualDuration": 30003,
+    "completed": true,
+    "startTime": 1760764440583,
+    "endTime": 1760764470586,
+    "category": "other",
+    "message": null,
+    "mode": "single",
+    "date": "2025-10-18",
+    "timestamp": "2025-10-18T05:14:30.586Z"
+  }
+]

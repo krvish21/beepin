@@ -1,0 +1,39 @@
+{
+  "totalTimers": 5,
+  "completedTimers": 5,
+  "totalDuration": 56000,
+  "completedDuration": 56039,
+  "streaks": {
+    "current": 2,
+    "best": 2,
+    "lastTimerDate": "2025-10-18"
+  },
+  "categories": {
+    "break": {
+      "total": 1,
+      "completed": 1,
+      "totalDuration": 5000,
+      "completedDuration": 5011
+    },
+    "other": {
+      "total": 4,
+      "completed": 4,
+      "totalDuration": 51000,
+      "completedDuration": 51028
+    }
+  },
+  "dailyStats": {
+    "2025-10-17": {
+      "total": 3,
+      "completed": 3,
+      "totalDuration": 21000,
+      "completedDuration": 21025
+    },
+    "2025-10-18": {
+      "total": 2,
+      "completed": 2,
+      "totalDuration": 35000,
+      "completedDuration": 35014
+    }
+  }
+}

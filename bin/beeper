@@ -1,0 +1,6 @@
+#!/usr/bin/env node
+
+const { beepin } = require('../index.js');
+
+const args = process.argv.slice(2);
+beepin(args);

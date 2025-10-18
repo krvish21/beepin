@@ -1,0 +1,26 @@
+{
+  "name": "beeper",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "bin": {
+    "beepin": "./bin/beeper"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "pkg": {
+    "scripts": "index.js",
+    "assets": ["sounds/**/*"],
+    "targets": [ "node18-linux-arm64", "node18-linux-x64", "node18-win-x64", "node18-macos-x64" ],
+    "outputPath": "dist"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "node-notifier": "^10.0.1",
+    "node-wav-player": "^1.0.0"
+  }
+}
